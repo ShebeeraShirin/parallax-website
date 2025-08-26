@@ -1,0 +1,7 @@
+_iub.csRC = { consApiKey: '2hSkLbeCPjewOWtjX3EfStdyE4PDr4nU', showBranding: false, publicId: '17d9c1c1-db31-4e1a-be5e-bff9eee6d8cd' }
+_iub.csEnabled = true;
+_iub.csPurposes = [1,4,5];
+_iub.cpUpd = 1750072836;
+_iub.csT = 2.0;
+_iub.googleConsentModeV2 = true;
+_iub.totalNumberOfProviders = 7;
